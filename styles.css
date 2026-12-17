@@ -118,5 +118,19 @@ body.home .hero:before{content:"";position:absolute;inset:0 0 auto 0;height:220p
 }
 @media(prefers-reduced-motion:reduce){.hero .ph{animation:none;transform:none}}
 
-/* hero display face */
-.hero h1{font-family:Chonburi,Georgia,serif;font-weight:400;letter-spacing:-.005em;line-height:1.08}
+/* typography system: Fraunces display + Poppins text */
+:root{--serif:Fraunces,"Iowan Old Style",Georgia,serif}
+body{font-feature-settings:"kern","liga";text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--serif);font-optical-sizing:auto;font-variation-settings:"SOFT" 40,"WONK" 0;text-wrap:balance}
+h1,h2{font-weight:600;letter-spacing:-.025em;line-height:1.04}
+h3{font-weight:600;letter-spacing:-.01em;line-height:1.2}
+.hero h1{font-weight:800;font-variation-settings:"SOFT" 60,"WONK" 1;letter-spacing:-.03em;line-height:1.02}
+.pghead h1{font-weight:700;font-variation-settings:"SOFT" 60,"WONK" 1}
+.steps .a{font-family:var(--serif);font-weight:300;font-variant-numeric:lining-nums;letter-spacing:-.02em}
+.facts b,.rooms figcaption{font-family:var(--serif);font-weight:600;letter-spacing:-.005em}
+.facts b{font-size:clamp(1.2rem,2vw,1.6rem)}
+.rooms figcaption{font-size:1.15rem}
+.hd nav{font-size:14px;letter-spacing:.03em}
+.btn{letter-spacing:.02em;font-weight:500}
+p{text-wrap:pretty}
+.concept{letter-spacing:.01em}
