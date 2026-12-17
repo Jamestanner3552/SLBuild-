@@ -104,8 +104,8 @@ body.home .hero:before{content:"";position:absolute;inset:0 0 auto 0;height:220p
 @media(max-width:860px){
  .hd img{height:62px}.hd{gap:10px;padding:16px 16px 12px}.hd nav{font-size:13.5px;gap:16px}
  .hero{height:78vh;min-height:480px}
- body.home .hero{height:calc(100svh - var(--bar,54px));height:calc(100dvh - var(--bar,54px));height:calc(100lvh - var(--bar,54px));min-height:520px}
- body.home .hero:not(.sub) .card{padding-bottom:calc(22px + 96px + env(safe-area-inset-bottom,0px))}
+ body.home .hero{height:calc(100svh - var(--bar,54px));height:calc(100dvh - var(--bar,54px));height:calc(100lvh - var(--bar,54px) + 72px);min-height:520px}
+ body.home .hero:not(.sub) .card{padding-bottom:calc(22px + 72px + 40px + env(safe-area-inset-bottom,0px))}
  .hero .card{right:0;left:0;max-width:none;padding:24px 20px 22px}
  .hero p{display:none}
  .facts{grid-template-columns:1fr;gap:18px}
