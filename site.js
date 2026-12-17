@@ -1,4 +1,6 @@
 (function(){
+var lz=[].slice.call(document.querySelectorAll('[data-bg]'));function ld(e){e.style.backgroundImage='url('+e.getAttribute('data-bg')+')';e.removeAttribute('data-bg')}
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(a){a.forEach(function(x){if(x.isIntersecting){ld(x.target);io.unobserve(x.target)}})},{rootMargin:'700px 0px'});lz.forEach(function(e){io.observe(e)})}else lz.forEach(ld);
 var M='https://static.wixstatic.com/media/a88fce_';
 function u(id,w,h){return M+id+'/v1/fit/w_'+w+',h_'+h+',q_85/p.jpg'}
 var G={

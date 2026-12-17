@@ -1,8 +1,8 @@
-@font-face{font-family:Poppins;font-weight:200;src:url(fonts/Poppins-Light.ttf);font-display:swap}
-@font-face{font-family:Poppins;font-weight:300;src:url(fonts/Poppins-Light.ttf);font-display:swap}
-@font-face{font-family:Poppins;font-weight:400;src:url(fonts/Poppins-Regular.ttf);font-display:swap}
-@font-face{font-family:Poppins;font-weight:500;src:url(fonts/Poppins-Medium.ttf);font-display:swap}
-@font-face{font-family:Poppins;font-weight:600;src:url(fonts/Poppins-Bold.ttf);font-display:swap}
+@font-face{font-family:Poppins;font-weight:200;src:url(fonts/Poppins-Light.woff) format("woff");font-display:swap}
+@font-face{font-family:Poppins;font-weight:300;src:url(fonts/Poppins-Light.woff) format("woff");font-display:swap}
+@font-face{font-family:Poppins;font-weight:400;src:url(fonts/Poppins-Regular.woff) format("woff");font-display:swap}
+@font-face{font-family:Poppins;font-weight:500;src:url(fonts/Poppins-Medium.woff) format("woff");font-display:swap}
+@font-face{font-family:Poppins;font-weight:600;src:url(fonts/Poppins-Bold.woff) format("woff");font-display:swap}
 :root{--ink:#1e1e1e;--tan:#a46b42;--tan2:#c79a74;--sand:#f3eee8;--stone:#d9d2c9;--mute:#6b6761}
 *{box-sizing:border-box;margin:0;padding:0}
 html{overflow-x:clip;scroll-behavior:smooth;-webkit-text-size-adjust:100%}
@@ -291,3 +291,4 @@ body.home .hero.sub{height:min(72svh,680px);min-height:440px}
 .trust li{display:block;padding:0;border:0;font-size:14px;color:rgba(255,255,255,.85)}
 .trust li b{display:block;font:700 clamp(2rem,3.6vw,3.2rem)/1 "Bodoni Moda",Georgia,serif;color:#fff;margin-bottom:6px}
 @media(max-width:860px){.tr{flex-direction:column;align-items:flex-start}.tp{max-width:none}}
+[data-bg]{background-color:var(--stone)}
