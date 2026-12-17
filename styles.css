@@ -117,3 +117,6 @@ body.home .hero:before{content:"";position:absolute;inset:0 0 auto 0;height:220p
  .rooms.strip{grid-template-columns:1fr}.qg .wrap{grid-template-columns:1fr}
 }
 @media(prefers-reduced-motion:reduce){.hero .ph{animation:none;transform:none}}
+
+/* hero display face */
+.hero h1{font-family:Chonburi,Georgia,serif;font-weight:400;letter-spacing:-.005em;line-height:1.08}
