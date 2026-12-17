@@ -20,9 +20,12 @@ h1,h2,h3{font-weight:600;letter-spacing:-.02em;line-height:1.08}
 /* hero */
 .hero{position:relative;height:min(82vh,820px);min-height:520px;overflow:hidden;background:var(--sand)}
 .hero .ph{position:absolute;inset:0;background:center/cover;transform:scale(1.06);animation:settle 2.6s cubic-bezier(.2,.7,.2,1) forwards}
-.hero .card{position:absolute;right:clamp(0px,4vw,64px);bottom:0;background:#fff;padding:clamp(28px,3.6vw,52px) clamp(24px,3.6vw,56px) clamp(26px,3vw,44px);max-width:min(640px,92vw)}
-.hero h1{font-size:clamp(2rem,4.2vw,3.7rem);margin-bottom:16px}
-.hero p{color:var(--mute);max-width:42ch;margin-bottom:22px}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(20,18,16,.72) 0%,rgba(20,18,16,.38) 38%,rgba(20,18,16,0) 70%),linear-gradient(to left,rgba(20,18,16,.45) 0%,rgba(20,18,16,0) 55%)}
+.hero .card{position:absolute;z-index:1;right:clamp(0px,4vw,64px);bottom:0;color:#fff;padding:clamp(28px,3.6vw,52px) clamp(24px,3.6vw,56px) clamp(34px,4vw,64px);max-width:min(680px,92vw)}
+.hero .card .btn{background:#fff;color:#1e1e1e}
+.hero .card .btn:hover{background:var(--tan,#a46b42);color:#fff}
+.hero h1{color:#fff;font-size:clamp(2rem,4.2vw,3.7rem);margin-bottom:16px;text-shadow:0 2px 24px rgba(0,0,0,.25)}
+.hero p{color:rgba(255,255,255,.88);max-width:42ch;margin-bottom:22px}
 .btn{display:inline-block;background:var(--ink);color:#fff;text-decoration:none;padding:14px 28px;font-weight:500;font-size:15px;letter-spacing:.01em;transition:.25s}
 .btn:hover{background:var(--tan)}
 .btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--ink)}
