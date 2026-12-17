@@ -292,3 +292,14 @@ body.home .hero.sub{height:min(72svh,680px);min-height:440px}
 .trust li b{display:block;font:700 clamp(2rem,3.6vw,3.2rem)/1 "Bodoni Moda",Georgia,serif;color:#fff;margin-bottom:6px}
 @media(max-width:860px){.tr{flex-direction:column;align-items:flex-start}.tp{max-width:none}}
 [data-bg]{background-color:var(--stone)}
+
+/* contact map */
+.mp{padding:0 clamp(20px,4vw,56px) clamp(60px,8vw,120px)}
+.mw{position:relative;max-width:1320px;margin:0 auto;height:clamp(420px,52vw,620px);background:var(--stone);overflow:hidden}
+.mw iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(.9) contrast(1.05) brightness(1.02);transition:filter .6s}
+.mw:hover iframe{filter:none}
+.mc{position:absolute;left:clamp(16px,3vw,40px);bottom:clamp(16px,3vw,40px);background:#fff;padding:clamp(24px,2.6vw,38px);width:min(380px,calc(100% - 32px));box-shadow:0 18px 50px rgba(0,0,0,.18)}
+.mc h2{font-size:clamp(1.5rem,2.2vw,2rem);margin-bottom:14px}
+.mc p{line-height:1.6;margin-bottom:10px}
+.mc .ms{color:var(--mute);font-size:14.5px;margin-bottom:22px}
+@media(max-width:700px){.mw{height:auto;display:flex;flex-direction:column}.mw iframe{position:static;height:300px}.mc{position:static;width:auto;box-shadow:none;border:1px solid var(--stone);border-top:0}}
