@@ -240,3 +240,23 @@ body.home .hero.sub{height:min(72svh,680px);min-height:440px}
 .feat p{color:#cfc9c0;max-width:30ch}
 .feat .btn{align-self:flex-start;background:#fff;color:var(--ink)}.feat .btn:hover{background:var(--tan);color:#fff}
 @media(max-width:860px){.feat{grid-template-columns:1fr}.feat .fi{aspect-ratio:4/3;min-height:0}}
+
+/* trust: left-aligned editorial rows instead of three centred columns */
+.trust{padding:clamp(60px,9vw,130px) clamp(20px,4vw,56px)}
+.tw{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(30px,6vw,100px);align-items:start}
+.trust h2{font-size:clamp(1.9rem,3.6vw,3.1rem);max-width:13ch}
+.trust ul{list-style:none;border-top:1px solid var(--stone)}
+.trust li{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:22px 0;border-bottom:1px solid var(--stone)}
+.trust li b{font:600 clamp(1.25rem,2vw,1.7rem)/1.15 var(--serif);letter-spacing:-.01em}
+.trust li span{color:var(--mute);font-size:15px;text-align:right;max-width:24ch}
+/* reviews */
+.rv{background:var(--sand);padding:clamp(60px,9vw,130px) clamp(20px,4vw,56px)}
+.rw{max-width:1240px;margin:0 auto}
+.rv h2{font-size:clamp(1.9rem,3.6vw,3.1rem);margin-bottom:clamp(26px,4vw,46px);text-align:right}
+.rg{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,2vw,28px)}
+.rg figure{background:#fff;padding:clamp(24px,2.6vw,38px);display:flex;flex-direction:column;gap:22px;position:relative}
+.rg figure:before{content:"\201C";font:700 4.2rem/.7 "Bodoni Moda",Georgia,serif;color:var(--tan)}
+.rg blockquote{font:400 1.2rem/1.45 var(--serif);color:#8a857d;letter-spacing:-.005em;flex:1}
+.rg figcaption{font-size:13.5px;color:#a8a39b;border-top:1px solid var(--stone);padding-top:14px}
+.rn{margin-top:22px;font-size:13px;color:var(--mute);max-width:70ch}.rn a{color:var(--tan)}
+@media(max-width:860px){.tw{grid-template-columns:1fr}.trust li{flex-direction:column;gap:4px}.trust li span{text-align:left;max-width:none}.rg{grid-template-columns:1fr}.rv h2{text-align:left}}
