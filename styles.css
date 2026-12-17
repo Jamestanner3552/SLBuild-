@@ -35,7 +35,7 @@ body.home .hd{position:absolute;left:0;right:0;background:transparent;z-index:20
 body.home .hd img{background:#fff;padding:5px;box-shadow:0 6px 30px rgba(0,0,0,.25)}
 body.home .hd nav a{color:#fff}
 body.home .hd nav a:hover,body.home .hd nav a.on{color:#fff;border-bottom-color:#fff}
-body.home .hero{height:calc(100vh - var(--bar,34px));height:calc(100svh - var(--bar,34px));min-height:560px}
+body.home .hero{height:calc(100vh - var(--bar,34px));height:calc(100svh - var(--bar,34px));height:calc(100dvh - var(--bar,34px));min-height:560px}
 body.home .hero:before{content:"";position:absolute;inset:0 0 auto 0;height:220px;z-index:1;background:linear-gradient(to bottom,rgba(20,18,16,.55),rgba(20,18,16,0))}
 /* inner pages */
 .pghead{max-width:1240px;margin:0 auto;padding:clamp(48px,7vw,96px) clamp(20px,4vw,56px) clamp(24px,4vw,48px)}
@@ -104,7 +104,7 @@ body.home .hero:before{content:"";position:absolute;inset:0 0 auto 0;height:220p
 @media(max-width:860px){
  .hd img{height:62px}.hd{gap:10px;padding:16px 16px 12px}.hd nav{font-size:13.5px;gap:16px}
  .hero{height:78vh;min-height:480px}
- body.home .hero{height:calc(100svh - var(--bar,54px));min-height:520px}
+ body.home .hero{height:calc(100svh - var(--bar,54px));height:calc(100dvh - var(--bar,54px));min-height:520px}
  .hero .card{right:0;left:0;max-width:none;padding:24px 20px 22px}
  .hero p{display:none}
  .facts{grid-template-columns:1fr;gap:18px}
